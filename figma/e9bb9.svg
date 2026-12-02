@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Back / preserved source interaction" opacity="0">
+<mask id="mask0_0_199" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="9" y="1" width="26" height="50">
+<path id="Shape" d="M33.9963 2.03644C35.1001 3.30561 35.1001 5.36335 33.9963 6.63253L17.1526 26.0006L33.9963 45.3688C35.1001 46.6379 35.1001 48.6957 33.9963 49.9649C32.8926 51.234 31.103 51.234 29.9993 49.9649L9.15848 26.0006L29.9993 2.03644C31.103 0.767266 32.8926 0.767266 33.9963 2.03644Z" fill-rule="evenodd" clip-rule="evenodd" fill="#006FFD"/>
+</mask>
+<g mask="url(#mask0_0_199)">
+<rect id="Fill" y="-0.00362729" width="43.9983" height="51.9988" fill="white"/>
+</g>
+</g>
+</svg>
