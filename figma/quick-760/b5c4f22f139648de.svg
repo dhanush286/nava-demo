@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="10.3211" height="10.3209" viewBox="0 0 10.3211 10.3209" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow Left">
+<mask id="mask0_0_60" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="2" y="0" width="7" height="11">
+<path id="Shape" d="M7.97858 0.403616C8.23749 0.655521 8.23749 1.06394 7.97858 1.31585L4.02753 5.16002L7.97858 9.0042C8.23749 9.25611 8.23749 9.66452 7.97858 9.91643C7.71967 10.1683 7.2999 10.1683 7.04099 9.91643L2.15235 5.16002L7.04099 0.403616C7.2999 0.151711 7.71967 0.151711 7.97858 0.403616Z" fill-rule="evenodd" clip-rule="evenodd" fill="#006FFD"/>
+</mask>
+<g mask="url(#mask0_0_60)">
+<rect id="Fill" x="0.000900049" y="0.000274852" width="10.3207" height="10.3207" fill="white"/>
+</g>
+</g>
+</svg>
